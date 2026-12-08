@@ -1,71 +1,71 @@
 {
   "area_id": "derak-mountain",
   "area_name": "کوهستان دراک",
-  "forecast_gregorian": "2026-12-07",
-  "forecast_shamsi": "1405/09/16",
-  "updated_at": "1405/09/16 - 14:03",
-  "fwi": 0.84,
+  "forecast_gregorian": "2026-12-08",
+  "forecast_shamsi": "1405/09/17",
+  "updated_at": "1405/09/17 - 15:53",
+  "fwi": 3.05,
   "risk_level_fa": "کم",
   "risk_level_en": "Low",
   "risk_color": "#22c55e",
   "points_count": 89,
-  "last_epoch": 1796639604,
+  "last_epoch": 1796732638,
   "grid_step": 0.008,
   "debug_samples": [
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.44942,
       "lat": 29.637383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     },
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.40942,
       "lat": 29.645383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     },
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.41742,
       "lat": 29.645383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     },
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.42542,
       "lat": 29.645383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     },
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.43342,
       "lat": 29.645383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     },
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.44142,
       "lat": 29.645383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     },
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.44942,
       "lat": 29.645383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     },
     {
-      "time": "2026-12-07",
+      "time": "2026-12-08",
       "lon": 52.39342,
       "lat": 29.653383,
-      "fwi": 0.75,
+      "fwi": 2.65,
       "err": null
     }
   ]
